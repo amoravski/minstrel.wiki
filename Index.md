@@ -5,7 +5,7 @@ Main topics:
     Mission statement (TO-DO)
     Code of conduct (TO-DO)
     Project description (TO-DO)
-    Architecture and technical details (TO-DO)
+    [Architecture and technical details](https://github.com/amoravski/minstrel/wiki/Architecture-and-technical-details)
 
 We hope you enjoy your stay!
 
