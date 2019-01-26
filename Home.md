@@ -1,5 +1,5 @@
-The minstrel wiki is seperated by language - by english and bulgarian.
-Уикито на минстрел е разделено на два езика - английски и български.
+The Minstrel wiki is seperated by language - by english and bulgarian.
+Уикито на Mинстрел е разделено на два езика - английски и български.
 
 [English/Английски](https://github.com/amoravski/minstrel/wiki/Index)
 
